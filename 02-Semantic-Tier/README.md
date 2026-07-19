@@ -24,10 +24,11 @@ The Tier 2 platform is architected around a robust, scalable, and fully automate
 | Component | Technology | Purpose |
 | :--- | :--- | :--- |
 | **Data Warehouse** | Snowflake | Centralized analytical data platform with isolated compute environments. |
-| **Transformation** | `dbt-core` (v1.7+) | Compiles and executes modular SQL for data transformations and tests. |
+| **Transformation (Core)**| `dbt-core` (v1.7+) | Used locally by analytics engineers to write and test modular SQL. |
+| **Transformation (Cloud)**| **dbt Cloud** | Production run management, documentation web-server, and Semantic Layer endpoint. |
 | **Language** | SQL (Snowflake Dialect) | Advanced analytical queries, window functions, and UDFs. |
-| **Orchestration** | Apache Airflow | Triggers, schedules, and monitors end-to-end data transformation pipelines. |
-| **IaC** | Terraform (v1.5+) | Codifies AWS infrastructure (ECS, ECR, VPC) and Snowflake objects (Roles, DBs, Warehouses). |
-| **Compute / Runtime** | AWS ECS (Fargate) | Serverless container execution for Airflow tasks and dbt execution steps. |
-| **Registry** | AWS ECR | Securely hosts Docker images for dbt and Airflow environments. |
-| **CI/CD** | GitHub Actions / GitLab CI | Validates code quality (SQLFluff), runs dbt slim CI, and deploys infrastructure. |
+| **Orchestration** | Apache Airflow | Triggers, schedules, and monitors end-to-end pipelines via the dbt Cloud API. |
+| **IaC** | Terraform (v1.5+) | Codifies AWS infrastructure, Snowflake objects, and dbt Cloud connection/job metadata. |
+| **Compute / Runtime** | AWS ECS (Fargate) | Serverless container execution for custom Airflow tasks and fallback script executions. |
+| **Registry** | AWS ECR | Securely hosts Docker images for custom execution environments. |
+| **CI/CD** | GitHub Actions / dbt Cloud | Validates code style (SQLFluff) and triggers dbt Cloud Slim CI webhooks on PRs. |
