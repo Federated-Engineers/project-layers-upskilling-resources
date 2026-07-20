@@ -1,16 +1,16 @@
-# project-layers-upskilling-resources
+# Project-Tiers-Upskilling-Resources
 
 # Federated Tier Upskilling Pointer
 
 Welcome to **The Runway**—the official bridging environment for **Federated Engineers**. 
 
-This repository is designed for your Runway Week, which takes place towards the end of your current project tier. Before you transition to the next level, you are given a full week of dedicated, hands-on autonomy to run experiments, break things in sandbox environments, and master the foundational tools of the upcoming tier before you ever touch our live production systems.
+This repository is designed for your `Runway Week`, which takes place towards the end of your current project tier. Before you transition to the next `Tier`, you are given a full week of dedicated, hands-on autonomy to run experiments, break things in sandbox environments, and master the foundational tools of the upcoming `Tier` before you touch the project for that specific `Tier`.
 
 ---
 
 ## Why The Runway Exists
 
-Moving from tier to tier means shifting your engineering mindset from a basic one to a more complex one. 
+Moving from `tier` to `tier` means shifting your engineering mindset from a basic one to a more complex one. 
 * *Locally executing scripts is not the same as managing warehouse state.*
 * *Running single-threaded operations is not the same as managing distributed Spark executors.*
 
