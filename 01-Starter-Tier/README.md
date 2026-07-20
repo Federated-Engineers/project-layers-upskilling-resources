@@ -1,12 +1,14 @@
 # Tier 1: Starter -  Pipelines, Ingestion, Storage & Extraction
 
-Welcome to **Tier 1**. The primary focus of this tier is to bridge the gap between local script writing and production-grade **ELT (Extract, Load, Transform)** paradigms. You will transition away from treating data as static local files and start treating it as an institutional asset flowing through structured infrastructure.
+### Welcome to **Tier 1**. 
 
-Before you touch massive clusters like EKS or real-time event streams like Kafka, you must master the mechanics of moving data reliably from point A to point B, managing permissions, and standardizing data formats.
+The primary focus of this tier is to bridge the gap between local script writing and production-grade **ELT (Extract, Load, Transform)** paradigms. You will transition away from treating data as static local files and start treating it as an institutional asset flowing through structured infrastructure.
+
+Before you touch massive clusters like EKS or real-time event streams like Kafka, you must master the mechanics of moving data reliably from `point A` to `point B`, managing permissions, and standardizing data formats.
 
 ---
 
-## 🎯 Tier Objectives
+## Tier Objectives
 
 By the end of this tier, you are expected to be fully proficient in the following architectural and operational competencies:
 
