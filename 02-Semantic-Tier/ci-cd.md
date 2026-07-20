@@ -39,8 +39,8 @@ CI is the practice of frequently merging developer code changes into a shared re
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[GitHub Actions Tutorial for Beginners (TechWorld with Nana)](https://www.youtube.com/watch?v=R8_veQiYBhI)** — An incredible conceptual and hands-on crash course showing how to establish GitHub Actions from absolute scratch.
-*   **[CI/CD Pipelines Explained Simply (DevOps Directive)](https://www.youtube.com/watch?v=scEDHsr3ggI)** — A beautiful architectural overview explaining exactly how pipelines function, separate from vendor lock-in.
+*   **[GitHub Actions Tutorial for Beginners](https://www.youtube.com/playlist?list=PLArH6NjfKsUhvGHrpag7SuPumMzQRhUKY)** — An incredible conceptual and hands-on crash course showing how to establish GitHub Actions from absolute scratch.
+*   **[CI/CD Pipelines Explained Simply ](https://www.youtube.com/watch?v=Xwpi0ITkL3U)** — A beautiful architectural overview explaining exactly how CI/CD pipelines function.
 
 ### 📖 Official Platform Reference
 *   **[Official GitHub Actions Documentation](https://docs.github.com/en/actions)** — The definitive reference manual encompassing syntax architectures, step-by-step quickstarts, enterprise runner security, and expression functions.
