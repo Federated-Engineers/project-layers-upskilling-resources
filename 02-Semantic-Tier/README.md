@@ -1,6 +1,8 @@
 # Tier 2: Semantic Layer & Analytics Engineering Platform
 
-Welcome to the **Tier 2 (Semantic)** repository. This repository encompasses the core analytics engineering workflows, data modeling standards, and the supporting cloud infrastructure required to run a scalable, enterprise-grade analytical platform.
+### Welcome to the **Tier 2. 
+
+This repository encompasses the core analytics engineering workflows, data modeling standards, and the supporting cloud infrastructure required to run a scalable, enterprise-grade analytical platform.
 
 This platform leverages modern data stack tools to transform raw ingested data into structured, high-performance, and business-ready semantic models, ensuring data quality, governance, and seamless accessibility for downstream BI and data science workloads.
 
