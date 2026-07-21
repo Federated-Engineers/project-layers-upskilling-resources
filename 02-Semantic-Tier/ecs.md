@@ -62,8 +62,7 @@ To effectively build and scale architectures on ECS, you must master these struc
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[Introduction to Amazon Elastic Container Service (Official AWS Overview)](https://www.youtube.com/watch?v=FnFvpIsBrog)** — The baseline architectural overview mapping out exactly how the platform works and integrates with Fargate.
-*   **[AWS ECS Tutorial for Beginners (TechWorld with Nana)](https://www.youtube.com/watch?v=o7s-c1aV6V4)** *(Search Title Reference)* — A comprehensive hands-on deep dive demonstrating how to construct task definitions and launch live microservices.
+*   **[Introduction to Amazon Elastic Container Service (Official AWS Overview)](https://www.youtube.com/watch?v=esISkPlnxL0)** — The baseline architectural overview mapping out exactly how the platform works and integrates with Fargate.
 
 ### 📖 Official Platform Reference
 *   **[Official Amazon ECS Documentation Portal](https://docs.aws.com/ecs/)** — The definitive guide containing key developer tutorials, configuration syntax structures, API reference calls, and architecture best practices.
