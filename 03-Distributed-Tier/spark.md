@@ -63,7 +63,7 @@ To architect production-ready data pipelines using Spark, you must master its mo
 
 ### 📺 Recommended YouTube Video Guides
 *   **[Pyspark Course Playlist](https://www.youtube.com/playlist?list=PLeEh_6coH9EpKzTz8mY9Qu-KlBSlpTc1s)** 
-*   **[Spark Architecture](https://www.youtube.com/watch?v=iXVIPQEGZ9Y&t=14s)** — A highly visual guide showing the paradigm shift from Hadoop MapReduce to Spark's in-memory processing.
+*   **[Spark Architecture](https://www.youtube.com/watch?v=iXVIPQEGZ9Y&t=14s)** 
 *   **[Spark Performance Tuning Playlist](https://www.youtube.com/playlist?list=PLWAuYt0wgRcLCtWzUxNg4BjnYlCZNEVth)** 
 
 ### 📖 Official Platform Reference
