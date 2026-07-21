@@ -59,8 +59,8 @@ Iceberg replaces directory listings by using a hierarchical tree of metadata tra
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[Apache Iceberg Explained in 10 Minutes for Data Engineers (Darshil Parmar)](https://www.youtube.com/watch?v=jwpnkbx30iY)** — A phenomenal visual, practical introduction demonstrating why open table formats are replacing legacy file setups.
-*   **[Apache Iceberg: What It Is and Why Everyone's Talking About It (Confluent Developer)](https://www.youtube.com/watch?v=TsmhRZElPvM)** — A great whiteboard architectural breakdown explaining its structural history and streaming interactions.
+*   **[Apache Iceberg Crash Course](https://www.youtube.com/watch?v=iGvj1gjbwl0)** 
+*   **[Apache Iceberg 101](https://www.youtube.com/playlist?list=PL-gIUf9e9CCskP6wP-NKRU9VhofMHYjcd)** 
 
 ### 📖 Official Platform Reference
 *   **[Official Apache Iceberg Documentation Hub](https://iceberg.apache.org/docs/latest/)** — The home repository for setting up environments, evaluating quickstarts, and configuring engines.
