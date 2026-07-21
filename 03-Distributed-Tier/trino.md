@@ -58,9 +58,8 @@ Trino runs via a Master/Worker architecture, separating planning operations from
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[How does Trino work? | Starburst DevCenter](https://www.youtube.com/watch?v=aJOT4JbrHM)** — A highly recommended visual guide that explains Trino’s internal engine layout, distributed processing steps, and query optimization tricks.
+*   **[Building Lake House with Trino and Iceberg](https://www.youtube.com/watch?v=XC63ycr7PFk)** 
 *   **[Keynote: Trino as Data Lakehouse](https://www.youtube.com/watch?v=gwV3smFiGEg)** — Explores the emergence of open lakehouse architectures and how Trino functions as an interactive query layer across open tables.
 
 ### 📖 Official Platform Reference
-*   **[Official Trino Documentation Portal](https://trino.io/docs/current/index.html)** — The main reference archive for configuring clusters, deploying connector components, tuning performance flags, and writing SQL syntax.
-*   **[Trino Ecosystem Integrations Index](https://trino.io/ecosystem/)** — The central repository listing official language client drivers, supported application integrations, and platform connectors.
+*   **[Official Trino Documentation](https://trino.io/docs/current/overview.html)** 
