@@ -56,3 +56,13 @@ Amazon EMR abstracts distributed infrastructure workflows into streamlined cloud
 *   **🎨 Release Labels:** Integrated software bundle definitions (e.g., `emr-7.13.0`) that guarantee precise, battle-tested version alignment across all concurrent tools like Spark, Hive, and Hadoop.
 *   **🔒 Security Configurations:** Centralized security policies applied templates across clusters to activate data-at-rest encryption, data-in-transit encryption, and Kerberos authorization protocols natively.
 *   **📓 EMR Studio:** A fully integrated web-based workspace providing managed Jupyter notebooks that let data engineers collaboratively test, debug, and run live Spark analytics pipelines.
+
+## 📚 Learning & Documentation Resources
+
+### 📺 Recommended YouTube Video Guides
+*   **[Amazon EMR Crash Cource](https://www.youtube.com/watch?v=v9nk6mVxJDU)** 
+*   **[EMR Tutorial for Beginners](https://www.youtube.com/watch?v=8bOgOvz6Tcg&t=76s)** 
+
+### 📖 Official Platform Reference
+*   **[Official EMR Documentation](https://docs.aws.amazon.com/emr/latest/ManagementGuide/emr-what-is-emr.html)** 
+
