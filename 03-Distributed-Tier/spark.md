@@ -62,9 +62,9 @@ To architect production-ready data pipelines using Spark, you must master its mo
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[Apache Spark Architecture & Concept Overview (FreeCodeCamp)](https://www.youtube.com/watch?v=_C8kWso4ne4)** — A thorough conceptual breakdown mapping out drivers, executors, partitions, and execution states.
-*   **[Spark Tutorial for Beginners | Spark Architecture ExplainedSimply](https://www.youtube.com/watch?v=d_kO39wmsus)** — A highly visual guide showing the paradigm shift from Hadoop MapReduce to Spark's in-memory processing.
+*   **[Pyspark Course Playlist](https://www.youtube.com/playlist?list=PLeEh_6coH9EpKzTz8mY9Qu-KlBSlpTc1s)** 
+*   **[Spark Architecture](https://www.youtube.com/watch?v=iXVIPQEGZ9Y&t=14s)** — A highly visual guide showing the paradigm shift from Hadoop MapReduce to Spark's in-memory processing.
+*   **[Spark Performance Tuning Playlist](https://www.youtube.com/playlist?list=PLWAuYt0wgRcLCtWzUxNg4BjnYlCZNEVth)** 
 
 ### 📖 Official Platform Reference
-*   **[Official Apache Spark Documentation Portal](https://spark.apache.org/docs/latest/)** — The definitive structural reference guide containing comprehensive programming quickstarts, configuration tables, and API docs for Python (PySpark), Scala, and SQL.
-*   **[Official PySpark Getting Started Guide](https://spark.apache.org/docs/latest/api/python/getting_started/index.html)** — The target repository index for setting up Spark configurations locally using Python environments.
+*   **[Apache Spark Deep Dive](https://luminousmen.com/series/mastering-apache-spark/)**
