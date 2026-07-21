@@ -69,8 +69,7 @@ To orchestrate modern analytics pipelines effectively, teams must master these p
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[What is dbt? (Data Build Tool) - A 5-Minute Explanation (Kahan Data Solutions)](https://www.youtube.com/watch?v=4eF487ekAIs)** — A fantastic, ultra-concise breakdown illustrating how dbt fundamentally changes data warehousing architectures[cite: 3].
-*   **[dbt (Data Build Tool) Crash Course for Beginners (TechWorld with Nana)](https://www.youtube.com/watch?v=kYv_v456C_I)** — A comprehensive end-to-end tutorial modeling structural workflows, code compilation, and staging integrations[cite: 3].
+*   **[What is dbt? (Data Build Tool) - dbt Fundamentals course (dbt Studio))](https://learn.getdbt.com/learn/course/dbt-fundamentals/welcome-to-dbt-fundamentals-5min/welcome)** — A fantastic, ultra-concise breakdown illustrating how dbt fundamentally changes data warehousing architectures[cite: 3].
 
 ### 📖 Official Platform Reference
-*   **[Official dbt Cloud Documentation Portal](https://docs.getdbt.com/docs/cloud/about-cloud)** — The official blueprint for utilizing dbt Cloud, covering developer environments, configuring continuous integration webhooks, setting run alerts, and utilizing the cloud-native IDE[cite: 3].
+*   **[Official dbt Cloud Documentation Portal](https://docs.getdbt.com/docs/introduction?version=1.12)** — The official blueprint for utilizing dbt Cloud, covering developer environments, configuring continuous integration webhooks, setting run alerts, and utilizing the cloud-native IDE[cite: 3].
