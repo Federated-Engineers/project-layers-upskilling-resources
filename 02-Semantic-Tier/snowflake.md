@@ -59,8 +59,7 @@ Snowflake operates via a proprietary three-layer configuration that isolates dis
 ## 📚 Learning & Documentation Resources
 
 ### 📺 Recommended YouTube Video Guides
-*   **[What is Snowflake? Complete Architecture Deep Dive](https://www.youtube.com/watch?v=ZzF6ks46Oco)** — An excellent recent introductory guide illustrating the separation of storage and compute and how the 3 layers interact.
-*   **[Snowflake Architecture Explained | Storage, Compute & Cloud Services](https://www.youtube.com/watch?v=coAOTbEVGfk)** — A comprehensive structural breakdown mapping micro-partitions, virtual warehouses, and query processing internals.
+*   **[Snowflake Crash Course](https://www.youtube.com/watch?v=2t-ls6ekA8E&t=147s)** — An excellent recent introductory guide illustrating the separation of storage and compute and how the 3 layers interact.
 
 ### 📖 Official Platform Reference
 *   **[Official Snowflake Key Concepts and Architecture Docs](https://docs.snowflake.com/en/user-guide/intro-key-concepts)** — The definitive reference guide defining data layouts, self-managed service frameworks, and core configurations.
