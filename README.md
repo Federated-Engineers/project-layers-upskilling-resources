@@ -18,6 +18,23 @@ Instead of throwing you directly into a complex project, we give you a time-boxe
 
 ---
 
+```Text
++-------------------------------------------------------------------------------------------------+
+|                                    FEDERATED ENGINEERS MATRIX                                   |
++------------------+------------------+------------------+------------------+---------------------+
+| 🟢 STARTER       | 🔵 SEMANTIC      | 🟡 DISTRIBUTED    | 🟠 INFRASTRUCTURE| 🔴 VELOCITY         |
+| (Core ETL)       | (Analytics Eng.) | (Big Data)       | (DevOps/GitOps)  | (Streaming)         |
++------------------+------------------+------------------+------------------+---------------------+
+| • Python         | • dbt-core       | • Apache Spark   | • Terraform      | • Apache Kafka      |
+| • Airflow        | • Snowflake      | • PySpark        | • Docker         | • KRaft             |
+| • AWS S3/Athena  | • SQL Modeling   | • Parquet        | • Kubernetes     | • Strimzi           |
+| • PostgreSQL     | • Terraform      | • AWS EMR        | • Prometheus     | • Kubernetes        |
+| • AWS Glue/APIs  | • AWS ECS/ECR    | • Iceberg/Trino  | • Grafana/Airbyte| • Kafka Connect/CDC |
++------------------+------------------+------------------+------------------+---------------------+
+| Phase 1: Ingest  | Phase 2: Model   | Phase 3: Scale   | Phase 4: Automate| Phase 5: Stream     |
++------------------+------------------+------------------+------------------+---------------------+
+```
+
 ## The 5-Tier Journey & Bridging Milestones
 
 | Current Tier | Target Tier | Bridge Milestone (What you do this week) | Key Technologies |
